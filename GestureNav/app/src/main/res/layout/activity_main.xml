@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:background="#0D0D0D">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="GESTURE NAV"
+        android:textSize="28sp"
+        android:textColor="#FFFFFF"
+        android:textStyle="bold"
+        android:letterSpacing="0.1"
+        android:layout_marginTop="16dp"
+        android:layout_marginBottom="4dp"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Control sin contacto"
+        android:textSize="13sp"
+        android:textColor="#888888"
+        android:layout_marginBottom="40dp"/>
+
+    <!-- Status box -->
+    <TextView
+        android:id="@+id/tvStatus"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="16dp"
+        android:textColor="#CCCCCC"
+        android:textSize="14sp"
+        android:lineSpacingExtra="4dp"
+        android:background="#1A1A1A"
+        android:fontFamily="monospace"
+        android:text="Verificando permisos..."
+        android:layout_marginBottom="32dp"/>
+
+    <!-- Botón Accesibilidad -->
+    <Button
+        android:id="@+id/btnAccessibility"
+        android:layout_width="match_parent"
+        android:layout_height="52dp"
+        android:text="Activar Accesibilidad"
+        android:textColor="#000000"
+        android:backgroundTint="#FFFFFF"
+        android:layout_marginBottom="12dp"/>
+
+    <!-- Botón Overlay -->
+    <Button
+        android:id="@+id/btnOverlay"
+        android:layout_width="match_parent"
+        android:layout_height="52dp"
+        android:text="Permitir Overlay"
+        android:textColor="#000000"
+        android:backgroundTint="#FFFFFF"
+        android:layout_marginBottom="32dp"/>
+
+    <!-- Switch principal -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:padding="16dp"
+        android:background="#1A1A1A">
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Activar GestureNav"
+            android:textColor="#FFFFFF"
+            android:textSize="16sp"/>
+
+        <Switch
+            android:id="@+id/switchService"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:thumbTint="#FFFFFF"
+            android:trackTint="#444444"/>
+
+    </LinearLayout>
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="#222222"
+        android:layout_marginTop="32dp"
+        android:layout_marginBottom="16dp"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="GESTOS DISPONIBLES"
+        android:textColor="#555555"
+        android:textSize="11sp"
+        android:letterSpacing="0.15"
+        android:layout_marginBottom="12dp"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="👋  Palma abierta → Apps recientes\n✊  Puño cerrado → Atrás\n👈  Mover mano izquierda → App siguiente\n👉  Mover mano derecha → App anterior"
+        android:textColor="#888888"
+        android:textSize="13sp"
+        android:lineSpacingExtra="6dp"/>
+
+</LinearLayout>
